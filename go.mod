@@ -1,6 +1,6 @@
 module github.com/pmoscode/go-common
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/eclipse/paho.mqtt.golang v1.5.2
@@ -12,6 +12,6 @@ require (
 require (
 	github.com/gorilla/websocket v1.5.4-0.20250319132907-e064f32e3674 // indirect
 	go.yaml.in/yaml/v3 v3.0.6 // indirect
-	golang.org/x/net v0.63.0 // indirect
+	golang.org/x/net v0.65.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
 )
